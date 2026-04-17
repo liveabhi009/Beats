@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Michroma&family=Montserrat:wght@100..900&family=Poppins:wght@100..900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: {
+        poppins: ["Poppins", "sans-serif"],
+        fonts: ["Montserrat", "sans-serif"],
+        fonds: ["Michroma", "sans-serif"],
+        foont: ["Inter", "sans-serif"]
+      }
+    }
+  }
+}
+</script>
+<title>Beats</title>
+</head>
+<body>
+<main class="bg-black min-h-screen lg:px-30 px-10 text-white overflow-hidden">
+<nav class="flex justify-between">
+
+  <img src="./Photos/beatsLogo.png" class="h-[40px] mt-10">
+  <ul class="flex flex-row text-white lg:gap-20 mt-10 text-2xl gap-12 px-10 font-poppins">
+    <li class="cursor-pointer hover:underline hidden lg:flex">Home</li>
+    <li class="cursor-pointer hover:underline hidden lg:flex">Specs</li>
+    <li class="cursor-pointer hover:underline hidden lg:flex">Case</li>
+    <li class="cursor-pointer hover:underline hidden lg:flex">Products</li>
+    <li class="cursor-pointer hover:underline hidden lg:flex">Shop</li>
+  </ul>
+  <span class="lg:hidden mt-10 text-2xl">
+    <i class="fa-solid fa-bars text-white"></i>
+  </span>
+
+</nav>
+<img src="./Photos/mainImage.png"
+class="h-[400px] lg:h-[600px] hidden lg:flex absolute top-0 xl:left-60 left-40">
+
+<section class="flex justify-between md:px-30 px-2  gap-10 ">
+                <div class="lg:w-1/2"></div>
+        
+              <div class="flex flex-col justify-center  text-white gap-6">
+                <span class="flex justify-center">
+                     <img src="./Photos/onEar.png" alt="" class="mt-10" >
+
+
+                </span>
+               <span class="md:w-1/2 flex flex-col gap-6 hidden lg:flex" >
+                <h1 class="text-4xl font-bold ">Beats 3</h1>
+                <h1 class="text-white text-bold lg:text-2xl text-4xl">overview</h1>
+                <p class="text-center">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Pariatur id vitae debitis iste. Rerum, saepe ipsam! Repudiandae ipsam quae error!</p>
+                
+                       <button class="w-auto bg-stone-800  text-center flex gap-6 px-6 py-2 rounded-md hover:bg-red-700 mb-20"><img src="./Icons/shoppingBag.png" alt="" class="h-[20px]"> Add to Bag <span class="font-bold text-white">N399K</span></button>
+                       </span>
+  <span class="flex justify-center items-center  flex-col  gap-6 lg:hidden" >
+                <h1 class="text-4xl font-bold ">Beats 3</h1>
+                <h1 class="text-white text-bold text-3xl">over view</h1>
+                <p class="w-auto">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Pariatur id vitae debitis iste. Rerum, saepe ipsam! Repudiandae ipsam quae error!</p>
+                
+                 <button class="w-auto bg-stone-800 flex items-center gap-4 px-6 py-2 rounded-md mb-20">
+  
+  <img src="./Icons/shoppingBag.png" alt="" class="h-5">
+
+  <span>Add to Bag</span>
+
+  <span class="font-bold text-white">N399K</span>
+
+</button>
+ </span>             
+ </div>           
+        </section>
+<section class="md:flex justify-between px-20 flex flex-wrap gap-10">
+  <img src="./Photos/appleLogo.png">
+  <img src="./Photos/spotifyLogo.png" class="mt-5">
+  <img src="./Photos/amazonLogo.png" class="mt-5">
+  <img src="./Photos/youtubeLogo.png" class="mt-5">
+</section>
+<span class="flex justify-center">
+  <img src="./Icons/specsLogo.png" class="mt-10">
+</span>
+<section class="md:flex justify-between lg:px-80 flex flex-wrap">
+  <span>
+    <img src="./Photos/specsImage.png" class="md:hidden px-20">
+  </span>
+
+  <div class="flex md:flex-col gap-10 mt-10 flex-wrap">
+    <span class="md:px-20">
+      <img src="./Icons/bluetooth.png" class="h-8 w-8">
+      <h1 class="font-bold">Connection</h1>
+      <p>Bluetooth v5.2</p>
+    </span>
+    <span class="md:px-10">
+      <img src="./Icons/battery.png" class="h-8 w-8">
+      <h1 class="font-bold">Battery</h1>
+      <p>Duration 40h</p>
+    </span>
+
+    <span class="md:px-10">
+      <img src="./Icons/charger.png" class="h-8 w-8">
+      <h1 class="font-bold">Load</h1>
+      <p>Fast charge 4.2-AAC</p>
+    </span>
+
+    <span class="md:px-20">
+      <img src="./Icons/mic.png" class="h-8 w-8">
+      <h1 class="font-bold">Microphone</h1>
+      <p>Support Apple Siri & Google</p>
+    </span>
+
+  </div>
+
+  <span>
+    <img src="./Photos/specsImage.png" class="hidden md:flex mt-20">
+  </span>
+
+</section>
+<div class="flex justify-center py-10">
+  <img src="./Icons/caseLogo.png" alt="">
+</div>
+
+<section class="md:flex justify-between lg:px-40 px-10 gap-20">
+
+  <img src="./Photos/caseImage.png" alt="">
+
+  <div class="text-white mt-20 flex flex-col gap-10 py-5">
+
+    <p class="md:w-1/2">
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Inventore doloremque enim autem facere, voluptatum quo recusandae ut sed assumenda ad consequatur magni?
+    </p>
+
+    <button class="bg-stone-800 flex items-center gap-4 px-6 py-2 rounded-md hover:bg-blue-700 transition duration-300">
+      <img src="./Icons/group.png" alt="" class="h-5">
+      <span>More Info</span>
+    </button>
+
+  </div>
+
+</section>
+<section class="container bg-stone-800 mt-10 md:flex justify-between lg:px-30 rounded-md">
+  <div class="px-10 py-10">
+    <h1 class="text-2xl font-bold w-2/3 font-poppins">
+      Immerse yourself in your music
+    </h1>
+    <p class="mt-6">Buy Now Up to 40% off</p>
+
+    <button class="bg-black h-10 w-40 flex px-5 py-2 gap-4 rounded-md mt-6 hover:bg-yellow-700">
+      <img src="./Icons/shoppingBag.png"> Buy now
+    </button>
+  </div>
+
+  <img src="./Photos/buyNowSectionImage.png">
+</section>
+<div class="flex justify-center items-center">
+  <img src="./Icons/productLogo.png" class="mt-10">
+</div>
+
+<section class="flex justify-center">
+  <div class="container bg-black lg:w-1/2 px-5 py-10 flex flex-wrap gap-10 mt-10">
+    <div class="relative">
+      <span class="bg-stone-800 h-40 w-40 flex justify-between px-5 py-24 rounded-md">
+        <h1 class="font-bold mt-10">Black <br>N299K</h1>
+        <button class="bg-black h-10 w-10 px-2 rounded-md mt-10">
+          <img src="./Icons/shoppingBag.png">
+        </button>
+      </span>
+      <img src="./Photos/black.png" class="h-[150px] absolute bottom-20 left-8 z-50">
+    </div>
+    <div class="relative">
+      <span class="bg-stone-800 h-40 w-40 flex justify-between px-5 py-24 rounded-md">
+        <h1 class="font-bold mt-10">Red Black <br>N299K</h1>
+        <button class="bg-black h-10 w-10 px-2 rounded-md mt-10">
+          <img src="./Icons/shoppingBag.png">
+        </button>
+      </span>
+      <img src="./Photos/redBlack.png" class="h-[150px] absolute bottom-20 left-8 z-50">
+    </div>
+
+    <div class="relative">
+      <span class="bg-stone-800 h-40 w-40 flex justify-between px-5 py-24 rounded-md">
+        <h1 class="font-bold mt-10">NightBlack <br>N299K</h1>
+        <button class="bg-black h-10 w-10 px-2 rounded-md mt-10">
+          <img src="./Icons/shoppingBag.png">
+        </button>
+      </span>
+      <img src="./Photos/nightBlack.png" class="h-[150px] absolute bottom-20 left-8 z-50">
+    </div>
+
+    <div class="relative">
+      <span class="bg-stone-800 h-40 w-40 flex justify-between px-5 py-24 rounded-md">
+        <h1 class="font-bold mt-10">Blue <br>N299K</h1>
+        <button class="bg-black h-10 w-10 px-2 rounded-md mt-10">
+          <img src="./Icons/shoppingBag.png">
+        </button>
+      </span>
+      <img src="./Photos/blue.png" class="h-[150px] absolute bottom-20 left-8 z-50">
+    </div>
+
+    <div class="relative">
+      <span class="bg-stone-800 h-40 w-40 flex justify-between px-5 py-24 rounded-md">
+        <h1 class="font-bold mt-5">Twilight Gray <br>N299K</h1>
+        <button class="bg-black h-10 w-10 px-2 rounded-md mt-10">
+          <img src="./Icons/shoppingBag.png">
+        </button>
+      </span>
+      <img src="./Photos/twilightGray.png" class="h-[150px] absolute bottom-20 left-8 z-50">
+    </div>
+  </div>
+</section>
+
+<section class="md:flex justify-between lg:px-10 py-10 flex flex-wrap font-poppins">
+
+  <img src="./Photos/beatsLogo.png" class="h-[40px] hidden md:flex">
+
+  <ul class="flex flex-col gap-2">
+    <h1 class="font-bold md:text-2xl">Products</h1>
+    <li class="mt-2 hover:underline cursor-pointer">Headphones</li>
+    <li class="hover:underline cursor-pointer">Earphones</li>
+    <li class="hover:underline cursor-pointer">Earbuds</li>
+    <li class="hover:underline cursor-pointer">Accessories</li>
+  </ul>
+
+  <ul class="flex flex-col gap-2 mb-20">
+    <h1 class="md:text-2xl font-bold">Support</h1>
+    <li class="mt-2 hover:underline cursor-pointer">Product Help</li>
+    <li class="hover:underline cursor-pointer">Register</li>
+    <li class="hover:underline cursor-pointer">Updates</li>
+    <li class="hover:underline cursor-pointer">Provides</li>
+  </ul>
+
+  <div class="flex flex-col gap-6">
+  <div class="bg-stone-800 h-14 w-60 rounded-md px-4 flex justify-between items-center">
+    
+    <input 
+      type="email" 
+      placeholder="Enter your email"
+      class="bg-transparent text-sm w-full placeholder-gray-400"
+    >
+
+ <button class="bg-black h-10 px-4 flex items-center gap-2 rounded-md hover:bg-red-700 transition duration-300">
+    <img src="./Icons/rightArrow.png" alt="" class="h-4">
+    <span class="text-sm">Subscribe</span>
+  </button>
+  </div>
+    <div class="flex gap-4 mb-20">
+      <button class="bg-stone-800"><img src="./Icons/facebook.png"></button>
+      <button class="bg-stone-800"><img src="./Icons/twitter.png"></button>
+      <button class="bg-stone-800"><img src="./Icons/instagram.png"></button>
+      <button class="bg-stone-800"><img src="./Icons/linkedin.png"></button>
+    </div>
+  </div>
+  <img src="./Icons/upArrow.png" class="h-[30px]">
+</section>
+</main>
+</body>
+</html>
