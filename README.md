@@ -40,6 +40,12 @@ Designed with a **mobile-first approach**, it adapts smoothly from small screens
 
 ---
 
+![img](./img1.png)
+![img](./img.png)
+![img](./img3.png)
+
+[CLICK_HERE](https://liveabhi009.github.io/Beats/)
+
 ## 📁 Folder Structure
 
 ```
